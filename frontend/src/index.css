@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --color-void: #050508;
+  --color-ink: #0b0b12;
+  --color-neon: #ff2e88;
+  --color-neon-soft: #ff6bb0;
+  --color-ion: #35c8ff;
+  --color-fog: #8b8b99;
+
+  --animate-flicker: flicker 6s linear infinite;
+  --animate-drift: drift 14s ease-in-out infinite alternate;
+  --animate-scan: scan 7s linear infinite;
+  --animate-blink: blink 1.6s steps(2, start) infinite;
+
+  @keyframes flicker {
+    0%, 92%, 96%, 100% { opacity: 1; }
+    93%, 95% { opacity: 0.55; }
+    94% { opacity: 0.85; }
+  }
+  @keyframes drift {
+    from { transform: translate3d(0, 0, 0) scale(1); }
+    to { transform: translate3d(-2%, 1.5%, 0) scale(1.06); }
+  }
+  @keyframes scan {
+    from { transform: translateY(-100%); }
+    to { transform: translateY(100vh); }
+  }
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-void);
+  color: #f4f4f6;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-neon);
+  color: #050508;
+}
