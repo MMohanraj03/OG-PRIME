@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import heroVisor from './assets/hero-visor.png'
+import heroVisor from './assets/hero-mask.jpg'
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:4000'
 const NAV_LINKS = ['Services', 'Hours', 'FAQ', 'Admin', 'Contact']
@@ -310,14 +310,14 @@ export default function App() {
     <div className="bg-void text-white overflow-x-hidden">
       <div className="relative flex min-h-screen flex-col overflow-hidden">
         {/* portrait */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-full md:w-[62%]">
+        <div className="pointer-events-none absolute inset-0 z-10 w-full">
           <img
             src={heroVisor}
-            alt="Person in profile wearing a glowing pink visor, wrapped in cyan smoke"
-            className="h-full w-full object-cover object-top opacity-95 animate-drift"
+            alt="OG PRIME masked hacker with pink and cyan smoke"
+            className="h-full w-full object-cover object-center opacity-95 animate-drift"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(to_right,#050508_0%,transparent_45%,transparent_70%,#050508_100%)]" />
-          <div className="absolute inset-0 bg-[linear-gradient(to_top,#050508_0%,transparent_35%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,#050508_0%,transparent_45%,transparent_80%,#050508_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_top,#050508_0%,transparent_20%)]" />
         </div>
 
         {/* scanline sweep */}
@@ -335,7 +335,7 @@ export default function App() {
 
       {/* Services */}
       <section id="services" className="mx-auto max-w-6xl px-6 py-20 md:px-10">
-        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-ion">01 // Services</p>
+        <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-ion">Services</p>
         <h2 className="mt-2 font-display text-3xl font-medium">Available Appointment Types</h2>
         <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {[
@@ -354,7 +354,7 @@ export default function App() {
 
       {/* Hours */}
       <section id="hours" className="mx-auto max-w-6xl px-6 py-16 md:px-10">
-        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-ion">02 // Office Hours</p>
+        <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-ion">Office Hours</p>
         <h2 className="mt-2 font-display text-3xl font-medium">Schedule &amp; Availability</h2>
         <div className="mt-8 grid gap-4 font-mono text-xs max-w-lg">
           <div className="flex justify-between border-b border-white/10 pb-3">
@@ -371,7 +371,7 @@ export default function App() {
 
       {/* FAQ */}
       <section id="faq" className="mx-auto max-w-6xl px-6 py-16 md:px-10">
-        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-ion">03 // FAQ</p>
+        <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-ion">FAQ</p>
         <h2 className="mt-2 font-display text-3xl font-medium">Before You Book</h2>
         <div className="mt-8 grid gap-8 md:grid-cols-2">
           {[
@@ -390,12 +390,12 @@ export default function App() {
 
       {/* Book & Contact */}
       <section id="book" className="mx-auto max-w-6xl px-6 py-16 md:px-10">
-        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-neon">04 // Book Appointment</p>
+        <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-neon">Book Appointment</p>
         <h2 className="mt-2 font-display text-3xl font-medium">Request a Slot</h2>
         <p className="mt-2 font-mono text-xs text-white/50">Date &amp; time fixed by admin (ogprimegod@gmail.com) only.</p>
         <BookingForm />
         <div id="admin" className="mt-16 border-t border-white/10 pt-10">
-          <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-ion">05 // Admin Console</p>
+          <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-ion">Admin Console</p>
           <h3 className="mt-2 font-display text-2xl font-medium">Fix Date/Time &amp; Approve</h3>
           <AdminPanel />
         </div>
